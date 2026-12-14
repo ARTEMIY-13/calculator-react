@@ -35,7 +35,6 @@ export default function Calculator() {
  <option value="divide">÷ поділити</option>
  </select>
  </label>
-5
  <label>
  Друге число
  <input type="number" step="any" value={b} onChange={(e) => setB(e.target.value)} />
