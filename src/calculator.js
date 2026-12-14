@@ -14,7 +14,6 @@ export function divide(a, b) {
  throw new Error('Ділення на нуль неможливе');
  }
  return a / b;
-4
 }
 const operations = { add, subtract, multiply, divide };
 /**
