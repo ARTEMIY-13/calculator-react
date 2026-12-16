@@ -25,7 +25,7 @@ describe('<Calculator />', () => {
  await user.selectOptions(screen.getByLabelText('Операція'), 'multiply')
  await user.type(screen.getByLabelText('Друге число'), '5')
  await user.click(screen.getByRole('button', { name: 'Обчислити' }))
-9
+
  expect(screen.getByRole('status')).toHaveTextContent('Результат: 20')
  })
  it('показує помилку при діленні на нуль', async () => {
